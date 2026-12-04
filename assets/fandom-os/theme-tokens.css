@@ -1,0 +1,56 @@
+/* FANDOM OS 26 / Approved Phase 3 asset tokens */
+:root, [data-fos-theme="blueberry-strawberry"] {
+  --fos-bg: #E3ECF6;
+  --fos-surface: #FAF8FC;
+  --fos-title: #C981A3;
+  --fos-bar: #B4C9E2;
+  --fos-accent: #975678;
+  --fos-ink: #384052;
+  --fos-muted: #66677A;
+  --fos-selected: #F0D6E5;
+  --fos-secondary: #8BA8CB;
+}
+[data-fos-theme="vanilla-peach"] {
+  --fos-bg: #F3EDD9;
+  --fos-surface: #FFFAF1;
+  --fos-title: #C78293;
+  --fos-bar: #E8C5D0;
+  --fos-accent: #99596E;
+  --fos-ink: #4B3B44;
+  --fos-muted: #75606B;
+  --fos-selected: #F5DDE4;
+  --fos-secondary: #E6D291;
+}
+[data-fos-theme="mint-berry-milk"] {
+  --fos-bg: #E3EFE9;
+  --fos-surface: #FAF8F2;
+  --fos-title: #C783AA;
+  --fos-bar: #BADBD0;
+  --fos-accent: #956080;
+  --fos-ink: #3D3F48;
+  --fos-muted: #696773;
+  --fos-selected: #F0D8E7;
+  --fos-secondary: #88ACB2;
+}
+[data-fos-theme="strawberry-cocoa"] {
+  --fos-bg: #F0E6E0;
+  --fos-surface: #FBF6EF;
+  --fos-title: #C987A6;
+  --fos-bar: #E6C6D3;
+  --fos-accent: #855368;
+  --fos-ink: #4D3C3F;
+  --fos-muted: #756167;
+  --fos-selected: #F1D7E3;
+  --fos-secondary: #B69B91;
+}
+
+:root {
+  --fos-light: #FFFFFF;
+  --fos-focus: var(--fos-accent);
+  --fos-control: 44px;
+  --fos-space: 8px;
+  --fos-radius: 2px;
+  --fos-font-ui: "IBM Plex Sans", Arial, "Microsoft YaHei", sans-serif;
+  --fos-font-mono: "IBM Plex Mono", Consolas, monospace;
+  --fos-font-editorial: "Ogg", "IBM Plex Serif", Georgia, serif;
+}

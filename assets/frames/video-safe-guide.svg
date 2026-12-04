@@ -1,0 +1,4 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="720" height="1280" viewBox="0 0 720 1280" role="img" aria-labelledby="title">
+  <title id="title">Video safe-area marks</title>
+  <path d="M48 124V88h36m552 0h36v36M48 1100v36h36m552 0h36v-36" fill="none" stroke="#355B4B" stroke-width="4"/><path d="M48 164v892m624-892v892" fill="none" stroke="#756F66" stroke-opacity=".75" stroke-width="2" stroke-dasharray="8 12"/>
+</svg>

@@ -1,0 +1,359 @@
+<!doctype html>
+<html lang="zh-CN" data-fos-theme="blueberry-strawberry"><head><meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1,viewport-fit=cover">
+<title>FANDOM OS 26 · Phase 3 素材目录</title><meta name="description" content="四主题分层素材与静态外观检查。"><meta name="page-type" content="software"><meta name="site-kind" content="software">
+<link rel="stylesheet" href="theme-tokens.css"><link rel="stylesheet" href="component-skins.css">
+<style>
+body{margin:0} a{color:inherit} .review{max-width:1280px;margin:auto;padding:32px 24px 64px}
+.review-header{display:flex;gap:24px;justify-content:space-between;align-items:start;border-top:2px solid var(--fos-ink);padding-top:16px}
+.review-header h1{margin:0 0 8px;font-size:26px}.review-header p{margin:0;color:var(--fos-muted)}
+.review-header label{display:grid;gap:6px;min-width:170px;font-size:14px} select{max-width:100%}
+.sample-desktop{padding:32px 24px 0;margin-top:32px;border:1px solid var(--fos-secondary)}
+.wordmark{display:block;width:min(100%,850px);height:auto}.subtitle{font:italic 700 24px/1.4 var(--fos-font-editorial);margin:8px 0 32px}
+.stage-layout{display:grid;grid-template-columns:96px minmax(0,1fr);gap:32px;align-items:start}
+.launcher{display:grid;gap:24px}.launcher figure{display:grid;place-items:center;gap:4px;margin:0;font-size:14px}
+.launcher img{width:48px;height:48px;image-rendering:pixelated}.app-icon{width:32px;height:32px;image-rendering:pixelated}
+.workspace{min-width:0;max-width:900px}.preview-columns{display:grid;grid-template-columns:1.05fr 1fr;gap:24px;align-items:center}
+.preview-columns figure{margin:0}.preview-columns .fos-photo{aspect-ratio:4/3;object-fit:contain}.preview-columns p{margin:0;font-size:14px;color:var(--fos-muted)}
+.window-bottom{display:flex;gap:16px;align-items:center;justify-content:space-between;flex-wrap:wrap;margin-top:16px}
+.sample-player{width:min(100%,420px);margin:16px 0 24px auto}.sample-player .fos-content{padding:12px}
+.sample-player .fos-player-controls{justify-content:center}.sample-taskbar{margin:0 -24px}.sample-taskbar .clock{margin-left:auto}
+.section-title{font-size:24px;margin:40px 0 16px}.controls-grid{display:flex;flex-wrap:wrap;gap:12px}.controls-grid figure{margin:0;display:grid;justify-items:center;gap:8px;font-size:13px}
+.state-strip{display:flex;flex-wrap:wrap;gap:12px;align-items:center}.catalogue-controls{display:flex;gap:16px;align-items:center;flex-wrap:wrap;margin-bottom:16px}
+.catalogue-grid{display:grid;grid-template-columns:repeat(auto-fill,minmax(210px,1fr));gap:16px}
+.catalogue-item{min-width:0;display:flex;flex-direction:column;gap:5px;padding:12px;text-decoration:none;border:1px solid var(--fos-secondary);background:var(--fos-surface)}
+.asset-canvas{height:136px;display:grid;place-items:center;background:var(--fos-bg);overflow:hidden}
+.asset-canvas img{max-width:94%;max-height:126px;object-fit:contain;image-rendering:auto}.asset-canvas img[src*="/icons/"]{width:48px;height:48px;image-rendering:pixelated}
+.catalogue-item strong{font-size:14px}.catalogue-item small{font:12px var(--fos-font-mono)}.catalogue-item code{overflow-wrap:anywhere;font-size:11px;color:var(--fos-muted)}
+.review-note{padding:16px 0;border-bottom:1px solid var(--fos-secondary);color:var(--fos-muted)} [hidden]{display:none!important}
+@media(max-width:700px){.review{padding:16px 16px 40px}.review-header{flex-direction:column;gap:16px}.review-header label{width:100%}.sample-desktop{padding:20px 12px 0;margin-top:24px}.stage-layout{grid-template-columns:1fr;gap:20px}.launcher{grid-template-columns:repeat(4,minmax(0,1fr));gap:12px}.preview-columns{grid-template-columns:1fr;gap:16px}.sample-taskbar{margin:0 -12px}.subtitle{font-size:19px;margin-bottom:24px}.workspace{width:100%}.catalogue-grid{grid-template-columns:repeat(2,minmax(0,1fr));gap:10px}.asset-canvas{height:100px}.asset-canvas img{max-height:94px}.review-header h1{font-size:22px}.sample-taskbar .fos-tab{min-width:0;flex:1}.sample-taskbar .clock{font-size:12px}.fos-titlebar>strong{font-size:14px}}
+@media(max-width:360px){.catalogue-grid{grid-template-columns:1fr}.fos-titlebar{gap:4px}.fos-titlebar__controls{gap:0}.sample-taskbar .fos-tab{font-size:14px;padding:6px}.sample-taskbar .clock{display:none}}
+</style></head>
+<body class="fos-desktop"><a href="#assets" style="position:absolute;left:-10000px" onfocus="this.style.left='16px'" onblur="this.style.left='-10000px'">跳至素材目录</a><main class="review">
+<header class="review-header"><div><h1>FANDOM OS 26 · 素材目录</h1><p>Phase 3 · 四主题素材、透明图层和静态组件外观</p></div><label>预览主题<select class="fos-field" id="theme"><option value="blueberry-strawberry">蓝莓草莓</option><option value="vanilla-peach">香草蜜桃</option><option value="mint-berry-milk">薄荷莓奶</option><option value="strawberry-cocoa">草莓可可</option></select></label></header>
+<section class="sample-desktop" aria-label="实际素材组合样张">
+<img src="../hero/fandom-os/blueberry-strawberry/wordmark.svg" data-theme-file="hero/fandom-os/{theme}/wordmark.svg" alt="FANDOM OS 26" class="wordmark">
+<p class="subtitle">Your 2026 digital universe</p>
+<div class="stage-layout"><aside class="launcher"><figure><img src="../icons/fandom-os/blueberry-strawberry/archive.svg" data-theme-file="icons/fandom-os/{theme}/archive.svg" alt="" class="app-icon"><figcaption>Archive</figcaption></figure><figure><img src="../icons/fandom-os/blueberry-strawberry/photos.svg" data-theme-file="icons/fandom-os/{theme}/photos.svg" alt="" class="app-icon"><figcaption>Photos</figcaption></figure><figure><img src="../icons/fandom-os/blueberry-strawberry/player.svg" data-theme-file="icons/fandom-os/{theme}/player.svg" alt="" class="app-icon"><figcaption>Player</figcaption></figure><figure><img src="../icons/fandom-os/blueberry-strawberry/export.svg" data-theme-file="icons/fandom-os/{theme}/export.svg" alt="" class="app-icon"><figcaption>Export</figcaption></figure></aside>
+<div class="workspace"><article class="fos-window"><div class="fos-titlebar"><img src="../icons/fandom-os/blueberry-strawberry/archive.svg" data-theme-file="icons/fandom-os/{theme}/archive.svg" alt="" class="app-icon"><strong>My 2026 archive</strong><div class="fos-titlebar__controls"><button type="button" class="fos-control" aria-label="最小化图形样本"><img src="../icons/fandom-os/controls/minimize.svg" alt="" ></button><button type="button" class="fos-control" aria-label="关闭图形样本"><img src="../icons/fandom-os/controls/close.svg" alt="" ></button></div></div>
+<div class="fos-menu">File　 View</div><div class="fos-content"><div class="preview-columns"><figure><img src="../hero/fandom-os/demo-stage.webp" alt="ImageGen 原创无人舞台演示图" class="fos-photo"><figcaption class="fos-meta">演示素材 · 个人照片由用户提供</figcaption></figure>
+<ul class="fos-list" role="listbox" aria-label="记录行外观样本"><li role="option" aria-selected="true"><img src="../icons/fandom-os/blueberry-strawberry/photos.svg" data-theme-file="icons/fandom-os/{theme}/photos.svg" alt="" class="app-icon">Yearly photo</li><li role="option" aria-selected="false"><img src="../icons/fandom-os/blueberry-strawberry/archive.svg" data-theme-file="icons/fandom-os/{theme}/archive.svg" alt="" class="app-icon">Annual album</li><li role="option" aria-selected="false"><img src="../icons/fandom-os/blueberry-strawberry/note.svg" data-theme-file="icons/fandom-os/{theme}/note.svg" alt="" class="app-icon">Year-end note</li></ul></div>
+<div class="window-bottom"><button type="button" class="fos-button fos-button--primary">主操作外观</button><span class="fos-meta">保存状态文字位置</span></div></div></article>
+<article class="fos-window sample-player"><div class="fos-titlebar"><img src="../icons/fandom-os/blueberry-strawberry/player.svg" data-theme-file="icons/fandom-os/{theme}/player.svg" alt="" class="app-icon"><strong>Player</strong></div><div class="fos-content"><div class="fos-player-controls"><button type="button" class="fos-control" aria-label="上一帧图形样本"><img src="../icons/fandom-os/controls/previous.svg" alt="" ></button><button type="button" class="fos-control" aria-label="播放图形样本"><img src="../icons/fandom-os/controls/play.svg" alt="" ></button><button type="button" class="fos-control" aria-label="下一帧图形样本"><img src="../icons/fandom-os/controls/next.svg" alt="" ></button><button type="button" class="fos-control" aria-label="停止图形样本"><img src="../icons/fandom-os/controls/stop.svg" alt="" ></button></div><label class="fos-meta">进度轨外观<input type="range" class="fos-range" min="0" max="100" value="35" aria-label="预览进度轨外观"></label></div></article></div></div>
+<div class="fos-taskbar sample-taskbar"><button class="fos-tab" type="button" aria-selected="true"><img src="../icons/fandom-os/blueberry-strawberry/archive.svg" data-theme-file="icons/fandom-os/{theme}/archive.svg" alt="" class="app-icon">Archive</button><button class="fos-tab" type="button" aria-selected="false"><img src="../icons/fandom-os/blueberry-strawberry/player.svg" data-theme-file="icons/fandom-os/{theme}/player.svg" alt="" class="app-icon">Player</button><button class="fos-tab" type="button" aria-selected="false"><img src="../icons/fandom-os/blueberry-strawberry/export.svg" data-theme-file="icons/fandom-os/{theme}/export.svg" alt="" class="app-icon">Export</button><span class="fos-meta clock">20:26</span></div></section>
+<p class="review-note">本页为素材审阅工具。主题选择、目录过滤、文件链接与控件状态可检查；窗口及播放按钮用于观察外观。</p>
+<section><h2 class="section-title">控件与状态</h2><div class="state-strip"><button class="fos-button fos-button--primary" type="button">主按钮</button><button class="fos-button" type="button">次按钮</button><button class="fos-button" type="button" disabled>禁用</button><label>输入与焦点<input class="fos-field" value="2026" aria-label="输入外观样本"></label></div>
+<h3>像素操作图形</h3><div class="controls-grid"><figure><button type="button" class="fos-control" aria-label="minimize"><img src="../icons/fandom-os/controls/minimize.svg" alt="" ></button><figcaption>minimize</figcaption></figure><figure><button type="button" class="fos-control" aria-label="maximize"><img src="../icons/fandom-os/controls/maximize.svg" alt="" ></button><figcaption>maximize</figcaption></figure><figure><button type="button" class="fos-control" aria-label="close"><img src="../icons/fandom-os/controls/close.svg" alt="" ></button><figcaption>close</figcaption></figure><figure><button type="button" class="fos-control" aria-label="play"><img src="../icons/fandom-os/controls/play.svg" alt="" ></button><figcaption>play</figcaption></figure><figure><button type="button" class="fos-control" aria-label="pause"><img src="../icons/fandom-os/controls/pause.svg" alt="" ></button><figcaption>pause</figcaption></figure><figure><button type="button" class="fos-control" aria-label="stop"><img src="../icons/fandom-os/controls/stop.svg" alt="" ></button><figcaption>stop</figcaption></figure><figure><button type="button" class="fos-control" aria-label="next"><img src="../icons/fandom-os/controls/next.svg" alt="" ></button><figcaption>next</figcaption></figure><figure><button type="button" class="fos-control" aria-label="previous"><img src="../icons/fandom-os/controls/previous.svg" alt="" ></button><figcaption>previous</figcaption></figure><figure><button type="button" class="fos-control" aria-label="volume"><img src="../icons/fandom-os/controls/volume.svg" alt="" ></button><figcaption>volume</figcaption></figure><figure><button type="button" class="fos-control" aria-label="check"><img src="../icons/fandom-os/controls/check.svg" alt="" ></button><figcaption>check</figcaption></figure><figure><button type="button" class="fos-control" aria-label="upload"><img src="../icons/fandom-os/controls/upload.svg" alt="" ></button><figcaption>upload</figcaption></figure><figure><button type="button" class="fos-control" aria-label="replace"><img src="../icons/fandom-os/controls/replace.svg" alt="" ></button><figcaption>replace</figcaption></figure><figure><button type="button" class="fos-control" aria-label="grid"><img src="../icons/fandom-os/controls/grid.svg" alt="" ></button><figcaption>grid</figcaption></figure><figure><button type="button" class="fos-control" aria-label="list"><img src="../icons/fandom-os/controls/list.svg" alt="" ></button><figcaption>list</figcaption></figure><figure><button type="button" class="fos-control" aria-label="chevron"><img src="../icons/fandom-os/controls/chevron.svg" alt="" ></button><figcaption>chevron</figcaption></figure><figure><button type="button" class="fos-control" aria-label="saved"><img src="../icons/fandom-os/controls/saved.svg" alt="" ></button><figcaption>saved</figcaption></figure></div></section>
+<section id="assets"><h2 class="section-title">独立素材文件</h2><div class="catalogue-controls"><label><input id="all-themes" type="checkbox"> 显示所有主题</label><label><input id="rasters" type="checkbox"> 显示 PNG 倍率导出</label><span class="fos-meta" id="count"></span></div><div class="catalogue-grid"><a href="../hero/fandom-os/blueberry-strawberry/wordmark.svg" class="catalogue-item" data-theme="blueberry-strawberry" data-raster="false">
+    <span class="asset-canvas"><img src="../hero/fandom-os/blueberry-strawberry/wordmark.svg" alt="FANDOM OS 26" loading="lazy"></span>
+    <strong>FANDOM OS 26</strong><small>858 × 78 · SVG</small><code>hero/fandom-os/blueberry-strawberry/wordmark.svg</code></a><a href="../hero/fandom-os/blueberry-strawberry/wordmark@2x.png" class="catalogue-item" data-theme="blueberry-strawberry" data-raster="true">
+    <span class="asset-canvas"><img src="../hero/fandom-os/blueberry-strawberry/wordmark@2x.png" alt="FANDOM OS 26 2x" loading="lazy"></span>
+    <strong>FANDOM OS 26 2x</strong><small>1716 × 156 · PNG</small><code>hero/fandom-os/blueberry-strawberry/wordmark@2x.png</code></a><a href="../hero/fandom-os/blueberry-strawberry/wallpaper-desktop.svg" class="catalogue-item" data-theme="blueberry-strawberry" data-raster="false">
+    <span class="asset-canvas"><img src="../hero/fandom-os/blueberry-strawberry/wallpaper-desktop.svg" alt="Blueberry & Strawberry desktop wallpaper" loading="lazy"></span>
+    <strong>Blueberry &amp; Strawberry desktop wallpaper</strong><small>1920 × 1200 · SVG</small><code>hero/fandom-os/blueberry-strawberry/wallpaper-desktop.svg</code></a><a href="../hero/fandom-os/blueberry-strawberry/wallpaper-desktop.webp" class="catalogue-item" data-theme="blueberry-strawberry" data-raster="false">
+    <span class="asset-canvas"><img src="../hero/fandom-os/blueberry-strawberry/wallpaper-desktop.webp" alt="Blueberry & Strawberry desktop" loading="lazy"></span>
+    <strong>Blueberry &amp; Strawberry desktop</strong><small>1920 × 1200 · WebP</small><code>hero/fandom-os/blueberry-strawberry/wallpaper-desktop.webp</code></a><a href="../hero/fandom-os/blueberry-strawberry/wallpaper-mobile.svg" class="catalogue-item" data-theme="blueberry-strawberry" data-raster="false">
+    <span class="asset-canvas"><img src="../hero/fandom-os/blueberry-strawberry/wallpaper-mobile.svg" alt="Blueberry & Strawberry mobile wallpaper" loading="lazy"></span>
+    <strong>Blueberry &amp; Strawberry mobile wallpaper</strong><small>1080 × 1920 · SVG</small><code>hero/fandom-os/blueberry-strawberry/wallpaper-mobile.svg</code></a><a href="../hero/fandom-os/blueberry-strawberry/wallpaper-mobile.webp" class="catalogue-item" data-theme="blueberry-strawberry" data-raster="false">
+    <span class="asset-canvas"><img src="../hero/fandom-os/blueberry-strawberry/wallpaper-mobile.webp" alt="Blueberry & Strawberry mobile" loading="lazy"></span>
+    <strong>Blueberry &amp; Strawberry mobile</strong><small>1080 × 1920 · WebP</small><code>hero/fandom-os/blueberry-strawberry/wallpaper-mobile.webp</code></a><a href="../icons/fandom-os/blueberry-strawberry/archive.svg" class="catalogue-item" data-theme="blueberry-strawberry" data-raster="false">
+    <span class="asset-canvas"><img src="../icons/fandom-os/blueberry-strawberry/archive.svg" alt="archive" loading="lazy"></span>
+    <strong>archive</strong><small>32 × 32 · SVG</small><code>icons/fandom-os/blueberry-strawberry/archive.svg</code></a><a href="../icons/fandom-os/blueberry-strawberry/archive@2x.png" class="catalogue-item" data-theme="blueberry-strawberry" data-raster="true">
+    <span class="asset-canvas"><img src="../icons/fandom-os/blueberry-strawberry/archive@2x.png" alt="archive 2x" loading="lazy"></span>
+    <strong>archive 2x</strong><small>64 × 64 · PNG</small><code>icons/fandom-os/blueberry-strawberry/archive@2x.png</code></a><a href="../icons/fandom-os/blueberry-strawberry/photos.svg" class="catalogue-item" data-theme="blueberry-strawberry" data-raster="false">
+    <span class="asset-canvas"><img src="../icons/fandom-os/blueberry-strawberry/photos.svg" alt="photos" loading="lazy"></span>
+    <strong>photos</strong><small>32 × 32 · SVG</small><code>icons/fandom-os/blueberry-strawberry/photos.svg</code></a><a href="../icons/fandom-os/blueberry-strawberry/photos@2x.png" class="catalogue-item" data-theme="blueberry-strawberry" data-raster="true">
+    <span class="asset-canvas"><img src="../icons/fandom-os/blueberry-strawberry/photos@2x.png" alt="photos 2x" loading="lazy"></span>
+    <strong>photos 2x</strong><small>64 × 64 · PNG</small><code>icons/fandom-os/blueberry-strawberry/photos@2x.png</code></a><a href="../icons/fandom-os/blueberry-strawberry/player.svg" class="catalogue-item" data-theme="blueberry-strawberry" data-raster="false">
+    <span class="asset-canvas"><img src="../icons/fandom-os/blueberry-strawberry/player.svg" alt="player" loading="lazy"></span>
+    <strong>player</strong><small>32 × 32 · SVG</small><code>icons/fandom-os/blueberry-strawberry/player.svg</code></a><a href="../icons/fandom-os/blueberry-strawberry/player@2x.png" class="catalogue-item" data-theme="blueberry-strawberry" data-raster="true">
+    <span class="asset-canvas"><img src="../icons/fandom-os/blueberry-strawberry/player@2x.png" alt="player 2x" loading="lazy"></span>
+    <strong>player 2x</strong><small>64 × 64 · PNG</small><code>icons/fandom-os/blueberry-strawberry/player@2x.png</code></a><a href="../icons/fandom-os/blueberry-strawberry/export.svg" class="catalogue-item" data-theme="blueberry-strawberry" data-raster="false">
+    <span class="asset-canvas"><img src="../icons/fandom-os/blueberry-strawberry/export.svg" alt="export" loading="lazy"></span>
+    <strong>export</strong><small>32 × 32 · SVG</small><code>icons/fandom-os/blueberry-strawberry/export.svg</code></a><a href="../icons/fandom-os/blueberry-strawberry/export@2x.png" class="catalogue-item" data-theme="blueberry-strawberry" data-raster="true">
+    <span class="asset-canvas"><img src="../icons/fandom-os/blueberry-strawberry/export@2x.png" alt="export 2x" loading="lazy"></span>
+    <strong>export 2x</strong><small>64 × 64 · PNG</small><code>icons/fandom-os/blueberry-strawberry/export@2x.png</code></a><a href="../icons/fandom-os/blueberry-strawberry/note.svg" class="catalogue-item" data-theme="blueberry-strawberry" data-raster="false">
+    <span class="asset-canvas"><img src="../icons/fandom-os/blueberry-strawberry/note.svg" alt="note" loading="lazy"></span>
+    <strong>note</strong><small>32 × 32 · SVG</small><code>icons/fandom-os/blueberry-strawberry/note.svg</code></a><a href="../icons/fandom-os/blueberry-strawberry/note@2x.png" class="catalogue-item" data-theme="blueberry-strawberry" data-raster="true">
+    <span class="asset-canvas"><img src="../icons/fandom-os/blueberry-strawberry/note@2x.png" alt="note 2x" loading="lazy"></span>
+    <strong>note 2x</strong><small>64 × 64 · PNG</small><code>icons/fandom-os/blueberry-strawberry/note@2x.png</code></a><a href="../icons/fandom-os/blueberry-strawberry/settings.svg" class="catalogue-item" data-theme="blueberry-strawberry" data-raster="false">
+    <span class="asset-canvas"><img src="../icons/fandom-os/blueberry-strawberry/settings.svg" alt="settings" loading="lazy"></span>
+    <strong>settings</strong><small>32 × 32 · SVG</small><code>icons/fandom-os/blueberry-strawberry/settings.svg</code></a><a href="../icons/fandom-os/blueberry-strawberry/settings@2x.png" class="catalogue-item" data-theme="blueberry-strawberry" data-raster="true">
+    <span class="asset-canvas"><img src="../icons/fandom-os/blueberry-strawberry/settings@2x.png" alt="settings 2x" loading="lazy"></span>
+    <strong>settings 2x</strong><small>64 × 64 · PNG</small><code>icons/fandom-os/blueberry-strawberry/settings@2x.png</code></a><a href="../frames/fandom-os/blueberry-strawberry/archive-window.svg" class="catalogue-item" data-theme="blueberry-strawberry" data-raster="false">
+    <span class="asset-canvas"><img src="../frames/fandom-os/blueberry-strawberry/archive-window.svg" alt="Archive window chrome" loading="lazy"></span>
+    <strong>Archive window chrome</strong><small>720 × 464 · SVG</small><code>frames/fandom-os/blueberry-strawberry/archive-window.svg</code></a><a href="../frames/fandom-os/blueberry-strawberry/player-window.svg" class="catalogue-item" data-theme="blueberry-strawberry" data-raster="false">
+    <span class="asset-canvas"><img src="../frames/fandom-os/blueberry-strawberry/player-window.svg" alt="Player window chrome" loading="lazy"></span>
+    <strong>Player window chrome</strong><small>480 × 176 · SVG</small><code>frames/fandom-os/blueberry-strawberry/player-window.svg</code></a><a href="../frames/fandom-os/blueberry-strawberry/album-frame.svg" class="catalogue-item" data-theme="blueberry-strawberry" data-raster="false">
+    <span class="asset-canvas"><img src="../frames/fandom-os/blueberry-strawberry/album-frame.svg" alt="Album artwork frame" loading="lazy"></span>
+    <strong>Album artwork frame</strong><small>256 × 256 · SVG</small><code>frames/fandom-os/blueberry-strawberry/album-frame.svg</code></a><a href="../frames/fandom-os/blueberry-strawberry/thumbnail-frame.svg" class="catalogue-item" data-theme="blueberry-strawberry" data-raster="false">
+    <span class="asset-canvas"><img src="../frames/fandom-os/blueberry-strawberry/thumbnail-frame.svg" alt="Gallery thumbnail frame" loading="lazy"></span>
+    <strong>Gallery thumbnail frame</strong><small>320 × 240 · SVG</small><code>frames/fandom-os/blueberry-strawberry/thumbnail-frame.svg</code></a><a href="../editorial/fandom-os/blueberry-strawberry/taskbar.svg" class="catalogue-item" data-theme="blueberry-strawberry" data-raster="false">
+    <span class="asset-canvas"><img src="../editorial/fandom-os/blueberry-strawberry/taskbar.svg" alt="Taskbar background" loading="lazy"></span>
+    <strong>Taskbar background</strong><small>1280 × 48 · SVG</small><code>editorial/fandom-os/blueberry-strawberry/taskbar.svg</code></a><a href="../editorial/fandom-os/blueberry-strawberry/titlebar.svg" class="catalogue-item" data-theme="blueberry-strawberry" data-raster="false">
+    <span class="asset-canvas"><img src="../editorial/fandom-os/blueberry-strawberry/titlebar.svg" alt="Titlebar background" loading="lazy"></span>
+    <strong>Titlebar background</strong><small>640 × 34 · SVG</small><code>editorial/fandom-os/blueberry-strawberry/titlebar.svg</code></a><a href="../hero/fandom-os/vanilla-peach/wordmark.svg" class="catalogue-item" data-theme="vanilla-peach" data-raster="false">
+    <span class="asset-canvas"><img src="../hero/fandom-os/vanilla-peach/wordmark.svg" alt="FANDOM OS 26" loading="lazy"></span>
+    <strong>FANDOM OS 26</strong><small>858 × 78 · SVG</small><code>hero/fandom-os/vanilla-peach/wordmark.svg</code></a><a href="../hero/fandom-os/vanilla-peach/wordmark@2x.png" class="catalogue-item" data-theme="vanilla-peach" data-raster="true">
+    <span class="asset-canvas"><img src="../hero/fandom-os/vanilla-peach/wordmark@2x.png" alt="FANDOM OS 26 2x" loading="lazy"></span>
+    <strong>FANDOM OS 26 2x</strong><small>1716 × 156 · PNG</small><code>hero/fandom-os/vanilla-peach/wordmark@2x.png</code></a><a href="../hero/fandom-os/vanilla-peach/wallpaper-desktop.svg" class="catalogue-item" data-theme="vanilla-peach" data-raster="false">
+    <span class="asset-canvas"><img src="../hero/fandom-os/vanilla-peach/wallpaper-desktop.svg" alt="Vanilla & Peach desktop wallpaper" loading="lazy"></span>
+    <strong>Vanilla &amp; Peach desktop wallpaper</strong><small>1920 × 1200 · SVG</small><code>hero/fandom-os/vanilla-peach/wallpaper-desktop.svg</code></a><a href="../hero/fandom-os/vanilla-peach/wallpaper-desktop.webp" class="catalogue-item" data-theme="vanilla-peach" data-raster="false">
+    <span class="asset-canvas"><img src="../hero/fandom-os/vanilla-peach/wallpaper-desktop.webp" alt="Vanilla & Peach desktop" loading="lazy"></span>
+    <strong>Vanilla &amp; Peach desktop</strong><small>1920 × 1200 · WebP</small><code>hero/fandom-os/vanilla-peach/wallpaper-desktop.webp</code></a><a href="../hero/fandom-os/vanilla-peach/wallpaper-mobile.svg" class="catalogue-item" data-theme="vanilla-peach" data-raster="false">
+    <span class="asset-canvas"><img src="../hero/fandom-os/vanilla-peach/wallpaper-mobile.svg" alt="Vanilla & Peach mobile wallpaper" loading="lazy"></span>
+    <strong>Vanilla &amp; Peach mobile wallpaper</strong><small>1080 × 1920 · SVG</small><code>hero/fandom-os/vanilla-peach/wallpaper-mobile.svg</code></a><a href="../hero/fandom-os/vanilla-peach/wallpaper-mobile.webp" class="catalogue-item" data-theme="vanilla-peach" data-raster="false">
+    <span class="asset-canvas"><img src="../hero/fandom-os/vanilla-peach/wallpaper-mobile.webp" alt="Vanilla & Peach mobile" loading="lazy"></span>
+    <strong>Vanilla &amp; Peach mobile</strong><small>1080 × 1920 · WebP</small><code>hero/fandom-os/vanilla-peach/wallpaper-mobile.webp</code></a><a href="../icons/fandom-os/vanilla-peach/archive.svg" class="catalogue-item" data-theme="vanilla-peach" data-raster="false">
+    <span class="asset-canvas"><img src="../icons/fandom-os/vanilla-peach/archive.svg" alt="archive" loading="lazy"></span>
+    <strong>archive</strong><small>32 × 32 · SVG</small><code>icons/fandom-os/vanilla-peach/archive.svg</code></a><a href="../icons/fandom-os/vanilla-peach/archive@2x.png" class="catalogue-item" data-theme="vanilla-peach" data-raster="true">
+    <span class="asset-canvas"><img src="../icons/fandom-os/vanilla-peach/archive@2x.png" alt="archive 2x" loading="lazy"></span>
+    <strong>archive 2x</strong><small>64 × 64 · PNG</small><code>icons/fandom-os/vanilla-peach/archive@2x.png</code></a><a href="../icons/fandom-os/vanilla-peach/photos.svg" class="catalogue-item" data-theme="vanilla-peach" data-raster="false">
+    <span class="asset-canvas"><img src="../icons/fandom-os/vanilla-peach/photos.svg" alt="photos" loading="lazy"></span>
+    <strong>photos</strong><small>32 × 32 · SVG</small><code>icons/fandom-os/vanilla-peach/photos.svg</code></a><a href="../icons/fandom-os/vanilla-peach/photos@2x.png" class="catalogue-item" data-theme="vanilla-peach" data-raster="true">
+    <span class="asset-canvas"><img src="../icons/fandom-os/vanilla-peach/photos@2x.png" alt="photos 2x" loading="lazy"></span>
+    <strong>photos 2x</strong><small>64 × 64 · PNG</small><code>icons/fandom-os/vanilla-peach/photos@2x.png</code></a><a href="../icons/fandom-os/vanilla-peach/player.svg" class="catalogue-item" data-theme="vanilla-peach" data-raster="false">
+    <span class="asset-canvas"><img src="../icons/fandom-os/vanilla-peach/player.svg" alt="player" loading="lazy"></span>
+    <strong>player</strong><small>32 × 32 · SVG</small><code>icons/fandom-os/vanilla-peach/player.svg</code></a><a href="../icons/fandom-os/vanilla-peach/player@2x.png" class="catalogue-item" data-theme="vanilla-peach" data-raster="true">
+    <span class="asset-canvas"><img src="../icons/fandom-os/vanilla-peach/player@2x.png" alt="player 2x" loading="lazy"></span>
+    <strong>player 2x</strong><small>64 × 64 · PNG</small><code>icons/fandom-os/vanilla-peach/player@2x.png</code></a><a href="../icons/fandom-os/vanilla-peach/export.svg" class="catalogue-item" data-theme="vanilla-peach" data-raster="false">
+    <span class="asset-canvas"><img src="../icons/fandom-os/vanilla-peach/export.svg" alt="export" loading="lazy"></span>
+    <strong>export</strong><small>32 × 32 · SVG</small><code>icons/fandom-os/vanilla-peach/export.svg</code></a><a href="../icons/fandom-os/vanilla-peach/export@2x.png" class="catalogue-item" data-theme="vanilla-peach" data-raster="true">
+    <span class="asset-canvas"><img src="../icons/fandom-os/vanilla-peach/export@2x.png" alt="export 2x" loading="lazy"></span>
+    <strong>export 2x</strong><small>64 × 64 · PNG</small><code>icons/fandom-os/vanilla-peach/export@2x.png</code></a><a href="../icons/fandom-os/vanilla-peach/note.svg" class="catalogue-item" data-theme="vanilla-peach" data-raster="false">
+    <span class="asset-canvas"><img src="../icons/fandom-os/vanilla-peach/note.svg" alt="note" loading="lazy"></span>
+    <strong>note</strong><small>32 × 32 · SVG</small><code>icons/fandom-os/vanilla-peach/note.svg</code></a><a href="../icons/fandom-os/vanilla-peach/note@2x.png" class="catalogue-item" data-theme="vanilla-peach" data-raster="true">
+    <span class="asset-canvas"><img src="../icons/fandom-os/vanilla-peach/note@2x.png" alt="note 2x" loading="lazy"></span>
+    <strong>note 2x</strong><small>64 × 64 · PNG</small><code>icons/fandom-os/vanilla-peach/note@2x.png</code></a><a href="../icons/fandom-os/vanilla-peach/settings.svg" class="catalogue-item" data-theme="vanilla-peach" data-raster="false">
+    <span class="asset-canvas"><img src="../icons/fandom-os/vanilla-peach/settings.svg" alt="settings" loading="lazy"></span>
+    <strong>settings</strong><small>32 × 32 · SVG</small><code>icons/fandom-os/vanilla-peach/settings.svg</code></a><a href="../icons/fandom-os/vanilla-peach/settings@2x.png" class="catalogue-item" data-theme="vanilla-peach" data-raster="true">
+    <span class="asset-canvas"><img src="../icons/fandom-os/vanilla-peach/settings@2x.png" alt="settings 2x" loading="lazy"></span>
+    <strong>settings 2x</strong><small>64 × 64 · PNG</small><code>icons/fandom-os/vanilla-peach/settings@2x.png</code></a><a href="../frames/fandom-os/vanilla-peach/archive-window.svg" class="catalogue-item" data-theme="vanilla-peach" data-raster="false">
+    <span class="asset-canvas"><img src="../frames/fandom-os/vanilla-peach/archive-window.svg" alt="Archive window chrome" loading="lazy"></span>
+    <strong>Archive window chrome</strong><small>720 × 464 · SVG</small><code>frames/fandom-os/vanilla-peach/archive-window.svg</code></a><a href="../frames/fandom-os/vanilla-peach/player-window.svg" class="catalogue-item" data-theme="vanilla-peach" data-raster="false">
+    <span class="asset-canvas"><img src="../frames/fandom-os/vanilla-peach/player-window.svg" alt="Player window chrome" loading="lazy"></span>
+    <strong>Player window chrome</strong><small>480 × 176 · SVG</small><code>frames/fandom-os/vanilla-peach/player-window.svg</code></a><a href="../frames/fandom-os/vanilla-peach/album-frame.svg" class="catalogue-item" data-theme="vanilla-peach" data-raster="false">
+    <span class="asset-canvas"><img src="../frames/fandom-os/vanilla-peach/album-frame.svg" alt="Album artwork frame" loading="lazy"></span>
+    <strong>Album artwork frame</strong><small>256 × 256 · SVG</small><code>frames/fandom-os/vanilla-peach/album-frame.svg</code></a><a href="../frames/fandom-os/vanilla-peach/thumbnail-frame.svg" class="catalogue-item" data-theme="vanilla-peach" data-raster="false">
+    <span class="asset-canvas"><img src="../frames/fandom-os/vanilla-peach/thumbnail-frame.svg" alt="Gallery thumbnail frame" loading="lazy"></span>
+    <strong>Gallery thumbnail frame</strong><small>320 × 240 · SVG</small><code>frames/fandom-os/vanilla-peach/thumbnail-frame.svg</code></a><a href="../editorial/fandom-os/vanilla-peach/taskbar.svg" class="catalogue-item" data-theme="vanilla-peach" data-raster="false">
+    <span class="asset-canvas"><img src="../editorial/fandom-os/vanilla-peach/taskbar.svg" alt="Taskbar background" loading="lazy"></span>
+    <strong>Taskbar background</strong><small>1280 × 48 · SVG</small><code>editorial/fandom-os/vanilla-peach/taskbar.svg</code></a><a href="../editorial/fandom-os/vanilla-peach/titlebar.svg" class="catalogue-item" data-theme="vanilla-peach" data-raster="false">
+    <span class="asset-canvas"><img src="../editorial/fandom-os/vanilla-peach/titlebar.svg" alt="Titlebar background" loading="lazy"></span>
+    <strong>Titlebar background</strong><small>640 × 34 · SVG</small><code>editorial/fandom-os/vanilla-peach/titlebar.svg</code></a><a href="../hero/fandom-os/mint-berry-milk/wordmark.svg" class="catalogue-item" data-theme="mint-berry-milk" data-raster="false">
+    <span class="asset-canvas"><img src="../hero/fandom-os/mint-berry-milk/wordmark.svg" alt="FANDOM OS 26" loading="lazy"></span>
+    <strong>FANDOM OS 26</strong><small>858 × 78 · SVG</small><code>hero/fandom-os/mint-berry-milk/wordmark.svg</code></a><a href="../hero/fandom-os/mint-berry-milk/wordmark@2x.png" class="catalogue-item" data-theme="mint-berry-milk" data-raster="true">
+    <span class="asset-canvas"><img src="../hero/fandom-os/mint-berry-milk/wordmark@2x.png" alt="FANDOM OS 26 2x" loading="lazy"></span>
+    <strong>FANDOM OS 26 2x</strong><small>1716 × 156 · PNG</small><code>hero/fandom-os/mint-berry-milk/wordmark@2x.png</code></a><a href="../hero/fandom-os/mint-berry-milk/wallpaper-desktop.svg" class="catalogue-item" data-theme="mint-berry-milk" data-raster="false">
+    <span class="asset-canvas"><img src="../hero/fandom-os/mint-berry-milk/wallpaper-desktop.svg" alt="Mint & Berry Milk desktop wallpaper" loading="lazy"></span>
+    <strong>Mint &amp; Berry Milk desktop wallpaper</strong><small>1920 × 1200 · SVG</small><code>hero/fandom-os/mint-berry-milk/wallpaper-desktop.svg</code></a><a href="../hero/fandom-os/mint-berry-milk/wallpaper-desktop.webp" class="catalogue-item" data-theme="mint-berry-milk" data-raster="false">
+    <span class="asset-canvas"><img src="../hero/fandom-os/mint-berry-milk/wallpaper-desktop.webp" alt="Mint & Berry Milk desktop" loading="lazy"></span>
+    <strong>Mint &amp; Berry Milk desktop</strong><small>1920 × 1200 · WebP</small><code>hero/fandom-os/mint-berry-milk/wallpaper-desktop.webp</code></a><a href="../hero/fandom-os/mint-berry-milk/wallpaper-mobile.svg" class="catalogue-item" data-theme="mint-berry-milk" data-raster="false">
+    <span class="asset-canvas"><img src="../hero/fandom-os/mint-berry-milk/wallpaper-mobile.svg" alt="Mint & Berry Milk mobile wallpaper" loading="lazy"></span>
+    <strong>Mint &amp; Berry Milk mobile wallpaper</strong><small>1080 × 1920 · SVG</small><code>hero/fandom-os/mint-berry-milk/wallpaper-mobile.svg</code></a><a href="../hero/fandom-os/mint-berry-milk/wallpaper-mobile.webp" class="catalogue-item" data-theme="mint-berry-milk" data-raster="false">
+    <span class="asset-canvas"><img src="../hero/fandom-os/mint-berry-milk/wallpaper-mobile.webp" alt="Mint & Berry Milk mobile" loading="lazy"></span>
+    <strong>Mint &amp; Berry Milk mobile</strong><small>1080 × 1920 · WebP</small><code>hero/fandom-os/mint-berry-milk/wallpaper-mobile.webp</code></a><a href="../icons/fandom-os/mint-berry-milk/archive.svg" class="catalogue-item" data-theme="mint-berry-milk" data-raster="false">
+    <span class="asset-canvas"><img src="../icons/fandom-os/mint-berry-milk/archive.svg" alt="archive" loading="lazy"></span>
+    <strong>archive</strong><small>32 × 32 · SVG</small><code>icons/fandom-os/mint-berry-milk/archive.svg</code></a><a href="../icons/fandom-os/mint-berry-milk/archive@2x.png" class="catalogue-item" data-theme="mint-berry-milk" data-raster="true">
+    <span class="asset-canvas"><img src="../icons/fandom-os/mint-berry-milk/archive@2x.png" alt="archive 2x" loading="lazy"></span>
+    <strong>archive 2x</strong><small>64 × 64 · PNG</small><code>icons/fandom-os/mint-berry-milk/archive@2x.png</code></a><a href="../icons/fandom-os/mint-berry-milk/photos.svg" class="catalogue-item" data-theme="mint-berry-milk" data-raster="false">
+    <span class="asset-canvas"><img src="../icons/fandom-os/mint-berry-milk/photos.svg" alt="photos" loading="lazy"></span>
+    <strong>photos</strong><small>32 × 32 · SVG</small><code>icons/fandom-os/mint-berry-milk/photos.svg</code></a><a href="../icons/fandom-os/mint-berry-milk/photos@2x.png" class="catalogue-item" data-theme="mint-berry-milk" data-raster="true">
+    <span class="asset-canvas"><img src="../icons/fandom-os/mint-berry-milk/photos@2x.png" alt="photos 2x" loading="lazy"></span>
+    <strong>photos 2x</strong><small>64 × 64 · PNG</small><code>icons/fandom-os/mint-berry-milk/photos@2x.png</code></a><a href="../icons/fandom-os/mint-berry-milk/player.svg" class="catalogue-item" data-theme="mint-berry-milk" data-raster="false">
+    <span class="asset-canvas"><img src="../icons/fandom-os/mint-berry-milk/player.svg" alt="player" loading="lazy"></span>
+    <strong>player</strong><small>32 × 32 · SVG</small><code>icons/fandom-os/mint-berry-milk/player.svg</code></a><a href="../icons/fandom-os/mint-berry-milk/player@2x.png" class="catalogue-item" data-theme="mint-berry-milk" data-raster="true">
+    <span class="asset-canvas"><img src="../icons/fandom-os/mint-berry-milk/player@2x.png" alt="player 2x" loading="lazy"></span>
+    <strong>player 2x</strong><small>64 × 64 · PNG</small><code>icons/fandom-os/mint-berry-milk/player@2x.png</code></a><a href="../icons/fandom-os/mint-berry-milk/export.svg" class="catalogue-item" data-theme="mint-berry-milk" data-raster="false">
+    <span class="asset-canvas"><img src="../icons/fandom-os/mint-berry-milk/export.svg" alt="export" loading="lazy"></span>
+    <strong>export</strong><small>32 × 32 · SVG</small><code>icons/fandom-os/mint-berry-milk/export.svg</code></a><a href="../icons/fandom-os/mint-berry-milk/export@2x.png" class="catalogue-item" data-theme="mint-berry-milk" data-raster="true">
+    <span class="asset-canvas"><img src="../icons/fandom-os/mint-berry-milk/export@2x.png" alt="export 2x" loading="lazy"></span>
+    <strong>export 2x</strong><small>64 × 64 · PNG</small><code>icons/fandom-os/mint-berry-milk/export@2x.png</code></a><a href="../icons/fandom-os/mint-berry-milk/note.svg" class="catalogue-item" data-theme="mint-berry-milk" data-raster="false">
+    <span class="asset-canvas"><img src="../icons/fandom-os/mint-berry-milk/note.svg" alt="note" loading="lazy"></span>
+    <strong>note</strong><small>32 × 32 · SVG</small><code>icons/fandom-os/mint-berry-milk/note.svg</code></a><a href="../icons/fandom-os/mint-berry-milk/note@2x.png" class="catalogue-item" data-theme="mint-berry-milk" data-raster="true">
+    <span class="asset-canvas"><img src="../icons/fandom-os/mint-berry-milk/note@2x.png" alt="note 2x" loading="lazy"></span>
+    <strong>note 2x</strong><small>64 × 64 · PNG</small><code>icons/fandom-os/mint-berry-milk/note@2x.png</code></a><a href="../icons/fandom-os/mint-berry-milk/settings.svg" class="catalogue-item" data-theme="mint-berry-milk" data-raster="false">
+    <span class="asset-canvas"><img src="../icons/fandom-os/mint-berry-milk/settings.svg" alt="settings" loading="lazy"></span>
+    <strong>settings</strong><small>32 × 32 · SVG</small><code>icons/fandom-os/mint-berry-milk/settings.svg</code></a><a href="../icons/fandom-os/mint-berry-milk/settings@2x.png" class="catalogue-item" data-theme="mint-berry-milk" data-raster="true">
+    <span class="asset-canvas"><img src="../icons/fandom-os/mint-berry-milk/settings@2x.png" alt="settings 2x" loading="lazy"></span>
+    <strong>settings 2x</strong><small>64 × 64 · PNG</small><code>icons/fandom-os/mint-berry-milk/settings@2x.png</code></a><a href="../frames/fandom-os/mint-berry-milk/archive-window.svg" class="catalogue-item" data-theme="mint-berry-milk" data-raster="false">
+    <span class="asset-canvas"><img src="../frames/fandom-os/mint-berry-milk/archive-window.svg" alt="Archive window chrome" loading="lazy"></span>
+    <strong>Archive window chrome</strong><small>720 × 464 · SVG</small><code>frames/fandom-os/mint-berry-milk/archive-window.svg</code></a><a href="../frames/fandom-os/mint-berry-milk/player-window.svg" class="catalogue-item" data-theme="mint-berry-milk" data-raster="false">
+    <span class="asset-canvas"><img src="../frames/fandom-os/mint-berry-milk/player-window.svg" alt="Player window chrome" loading="lazy"></span>
+    <strong>Player window chrome</strong><small>480 × 176 · SVG</small><code>frames/fandom-os/mint-berry-milk/player-window.svg</code></a><a href="../frames/fandom-os/mint-berry-milk/album-frame.svg" class="catalogue-item" data-theme="mint-berry-milk" data-raster="false">
+    <span class="asset-canvas"><img src="../frames/fandom-os/mint-berry-milk/album-frame.svg" alt="Album artwork frame" loading="lazy"></span>
+    <strong>Album artwork frame</strong><small>256 × 256 · SVG</small><code>frames/fandom-os/mint-berry-milk/album-frame.svg</code></a><a href="../frames/fandom-os/mint-berry-milk/thumbnail-frame.svg" class="catalogue-item" data-theme="mint-berry-milk" data-raster="false">
+    <span class="asset-canvas"><img src="../frames/fandom-os/mint-berry-milk/thumbnail-frame.svg" alt="Gallery thumbnail frame" loading="lazy"></span>
+    <strong>Gallery thumbnail frame</strong><small>320 × 240 · SVG</small><code>frames/fandom-os/mint-berry-milk/thumbnail-frame.svg</code></a><a href="../editorial/fandom-os/mint-berry-milk/taskbar.svg" class="catalogue-item" data-theme="mint-berry-milk" data-raster="false">
+    <span class="asset-canvas"><img src="../editorial/fandom-os/mint-berry-milk/taskbar.svg" alt="Taskbar background" loading="lazy"></span>
+    <strong>Taskbar background</strong><small>1280 × 48 · SVG</small><code>editorial/fandom-os/mint-berry-milk/taskbar.svg</code></a><a href="../editorial/fandom-os/mint-berry-milk/titlebar.svg" class="catalogue-item" data-theme="mint-berry-milk" data-raster="false">
+    <span class="asset-canvas"><img src="../editorial/fandom-os/mint-berry-milk/titlebar.svg" alt="Titlebar background" loading="lazy"></span>
+    <strong>Titlebar background</strong><small>640 × 34 · SVG</small><code>editorial/fandom-os/mint-berry-milk/titlebar.svg</code></a><a href="../hero/fandom-os/strawberry-cocoa/wordmark.svg" class="catalogue-item" data-theme="strawberry-cocoa" data-raster="false">
+    <span class="asset-canvas"><img src="../hero/fandom-os/strawberry-cocoa/wordmark.svg" alt="FANDOM OS 26" loading="lazy"></span>
+    <strong>FANDOM OS 26</strong><small>858 × 78 · SVG</small><code>hero/fandom-os/strawberry-cocoa/wordmark.svg</code></a><a href="../hero/fandom-os/strawberry-cocoa/wordmark@2x.png" class="catalogue-item" data-theme="strawberry-cocoa" data-raster="true">
+    <span class="asset-canvas"><img src="../hero/fandom-os/strawberry-cocoa/wordmark@2x.png" alt="FANDOM OS 26 2x" loading="lazy"></span>
+    <strong>FANDOM OS 26 2x</strong><small>1716 × 156 · PNG</small><code>hero/fandom-os/strawberry-cocoa/wordmark@2x.png</code></a><a href="../hero/fandom-os/strawberry-cocoa/wallpaper-desktop.svg" class="catalogue-item" data-theme="strawberry-cocoa" data-raster="false">
+    <span class="asset-canvas"><img src="../hero/fandom-os/strawberry-cocoa/wallpaper-desktop.svg" alt="Strawberry & Cocoa desktop wallpaper" loading="lazy"></span>
+    <strong>Strawberry &amp; Cocoa desktop wallpaper</strong><small>1920 × 1200 · SVG</small><code>hero/fandom-os/strawberry-cocoa/wallpaper-desktop.svg</code></a><a href="../hero/fandom-os/strawberry-cocoa/wallpaper-desktop.webp" class="catalogue-item" data-theme="strawberry-cocoa" data-raster="false">
+    <span class="asset-canvas"><img src="../hero/fandom-os/strawberry-cocoa/wallpaper-desktop.webp" alt="Strawberry & Cocoa desktop" loading="lazy"></span>
+    <strong>Strawberry &amp; Cocoa desktop</strong><small>1920 × 1200 · WebP</small><code>hero/fandom-os/strawberry-cocoa/wallpaper-desktop.webp</code></a><a href="../hero/fandom-os/strawberry-cocoa/wallpaper-mobile.svg" class="catalogue-item" data-theme="strawberry-cocoa" data-raster="false">
+    <span class="asset-canvas"><img src="../hero/fandom-os/strawberry-cocoa/wallpaper-mobile.svg" alt="Strawberry & Cocoa mobile wallpaper" loading="lazy"></span>
+    <strong>Strawberry &amp; Cocoa mobile wallpaper</strong><small>1080 × 1920 · SVG</small><code>hero/fandom-os/strawberry-cocoa/wallpaper-mobile.svg</code></a><a href="../hero/fandom-os/strawberry-cocoa/wallpaper-mobile.webp" class="catalogue-item" data-theme="strawberry-cocoa" data-raster="false">
+    <span class="asset-canvas"><img src="../hero/fandom-os/strawberry-cocoa/wallpaper-mobile.webp" alt="Strawberry & Cocoa mobile" loading="lazy"></span>
+    <strong>Strawberry &amp; Cocoa mobile</strong><small>1080 × 1920 · WebP</small><code>hero/fandom-os/strawberry-cocoa/wallpaper-mobile.webp</code></a><a href="../icons/fandom-os/strawberry-cocoa/archive.svg" class="catalogue-item" data-theme="strawberry-cocoa" data-raster="false">
+    <span class="asset-canvas"><img src="../icons/fandom-os/strawberry-cocoa/archive.svg" alt="archive" loading="lazy"></span>
+    <strong>archive</strong><small>32 × 32 · SVG</small><code>icons/fandom-os/strawberry-cocoa/archive.svg</code></a><a href="../icons/fandom-os/strawberry-cocoa/archive@2x.png" class="catalogue-item" data-theme="strawberry-cocoa" data-raster="true">
+    <span class="asset-canvas"><img src="../icons/fandom-os/strawberry-cocoa/archive@2x.png" alt="archive 2x" loading="lazy"></span>
+    <strong>archive 2x</strong><small>64 × 64 · PNG</small><code>icons/fandom-os/strawberry-cocoa/archive@2x.png</code></a><a href="../icons/fandom-os/strawberry-cocoa/photos.svg" class="catalogue-item" data-theme="strawberry-cocoa" data-raster="false">
+    <span class="asset-canvas"><img src="../icons/fandom-os/strawberry-cocoa/photos.svg" alt="photos" loading="lazy"></span>
+    <strong>photos</strong><small>32 × 32 · SVG</small><code>icons/fandom-os/strawberry-cocoa/photos.svg</code></a><a href="../icons/fandom-os/strawberry-cocoa/photos@2x.png" class="catalogue-item" data-theme="strawberry-cocoa" data-raster="true">
+    <span class="asset-canvas"><img src="../icons/fandom-os/strawberry-cocoa/photos@2x.png" alt="photos 2x" loading="lazy"></span>
+    <strong>photos 2x</strong><small>64 × 64 · PNG</small><code>icons/fandom-os/strawberry-cocoa/photos@2x.png</code></a><a href="../icons/fandom-os/strawberry-cocoa/player.svg" class="catalogue-item" data-theme="strawberry-cocoa" data-raster="false">
+    <span class="asset-canvas"><img src="../icons/fandom-os/strawberry-cocoa/player.svg" alt="player" loading="lazy"></span>
+    <strong>player</strong><small>32 × 32 · SVG</small><code>icons/fandom-os/strawberry-cocoa/player.svg</code></a><a href="../icons/fandom-os/strawberry-cocoa/player@2x.png" class="catalogue-item" data-theme="strawberry-cocoa" data-raster="true">
+    <span class="asset-canvas"><img src="../icons/fandom-os/strawberry-cocoa/player@2x.png" alt="player 2x" loading="lazy"></span>
+    <strong>player 2x</strong><small>64 × 64 · PNG</small><code>icons/fandom-os/strawberry-cocoa/player@2x.png</code></a><a href="../icons/fandom-os/strawberry-cocoa/export.svg" class="catalogue-item" data-theme="strawberry-cocoa" data-raster="false">
+    <span class="asset-canvas"><img src="../icons/fandom-os/strawberry-cocoa/export.svg" alt="export" loading="lazy"></span>
+    <strong>export</strong><small>32 × 32 · SVG</small><code>icons/fandom-os/strawberry-cocoa/export.svg</code></a><a href="../icons/fandom-os/strawberry-cocoa/export@2x.png" class="catalogue-item" data-theme="strawberry-cocoa" data-raster="true">
+    <span class="asset-canvas"><img src="../icons/fandom-os/strawberry-cocoa/export@2x.png" alt="export 2x" loading="lazy"></span>
+    <strong>export 2x</strong><small>64 × 64 · PNG</small><code>icons/fandom-os/strawberry-cocoa/export@2x.png</code></a><a href="../icons/fandom-os/strawberry-cocoa/note.svg" class="catalogue-item" data-theme="strawberry-cocoa" data-raster="false">
+    <span class="asset-canvas"><img src="../icons/fandom-os/strawberry-cocoa/note.svg" alt="note" loading="lazy"></span>
+    <strong>note</strong><small>32 × 32 · SVG</small><code>icons/fandom-os/strawberry-cocoa/note.svg</code></a><a href="../icons/fandom-os/strawberry-cocoa/note@2x.png" class="catalogue-item" data-theme="strawberry-cocoa" data-raster="true">
+    <span class="asset-canvas"><img src="../icons/fandom-os/strawberry-cocoa/note@2x.png" alt="note 2x" loading="lazy"></span>
+    <strong>note 2x</strong><small>64 × 64 · PNG</small><code>icons/fandom-os/strawberry-cocoa/note@2x.png</code></a><a href="../icons/fandom-os/strawberry-cocoa/settings.svg" class="catalogue-item" data-theme="strawberry-cocoa" data-raster="false">
+    <span class="asset-canvas"><img src="../icons/fandom-os/strawberry-cocoa/settings.svg" alt="settings" loading="lazy"></span>
+    <strong>settings</strong><small>32 × 32 · SVG</small><code>icons/fandom-os/strawberry-cocoa/settings.svg</code></a><a href="../icons/fandom-os/strawberry-cocoa/settings@2x.png" class="catalogue-item" data-theme="strawberry-cocoa" data-raster="true">
+    <span class="asset-canvas"><img src="../icons/fandom-os/strawberry-cocoa/settings@2x.png" alt="settings 2x" loading="lazy"></span>
+    <strong>settings 2x</strong><small>64 × 64 · PNG</small><code>icons/fandom-os/strawberry-cocoa/settings@2x.png</code></a><a href="../frames/fandom-os/strawberry-cocoa/archive-window.svg" class="catalogue-item" data-theme="strawberry-cocoa" data-raster="false">
+    <span class="asset-canvas"><img src="../frames/fandom-os/strawberry-cocoa/archive-window.svg" alt="Archive window chrome" loading="lazy"></span>
+    <strong>Archive window chrome</strong><small>720 × 464 · SVG</small><code>frames/fandom-os/strawberry-cocoa/archive-window.svg</code></a><a href="../frames/fandom-os/strawberry-cocoa/player-window.svg" class="catalogue-item" data-theme="strawberry-cocoa" data-raster="false">
+    <span class="asset-canvas"><img src="../frames/fandom-os/strawberry-cocoa/player-window.svg" alt="Player window chrome" loading="lazy"></span>
+    <strong>Player window chrome</strong><small>480 × 176 · SVG</small><code>frames/fandom-os/strawberry-cocoa/player-window.svg</code></a><a href="../frames/fandom-os/strawberry-cocoa/album-frame.svg" class="catalogue-item" data-theme="strawberry-cocoa" data-raster="false">
+    <span class="asset-canvas"><img src="../frames/fandom-os/strawberry-cocoa/album-frame.svg" alt="Album artwork frame" loading="lazy"></span>
+    <strong>Album artwork frame</strong><small>256 × 256 · SVG</small><code>frames/fandom-os/strawberry-cocoa/album-frame.svg</code></a><a href="../frames/fandom-os/strawberry-cocoa/thumbnail-frame.svg" class="catalogue-item" data-theme="strawberry-cocoa" data-raster="false">
+    <span class="asset-canvas"><img src="../frames/fandom-os/strawberry-cocoa/thumbnail-frame.svg" alt="Gallery thumbnail frame" loading="lazy"></span>
+    <strong>Gallery thumbnail frame</strong><small>320 × 240 · SVG</small><code>frames/fandom-os/strawberry-cocoa/thumbnail-frame.svg</code></a><a href="../editorial/fandom-os/strawberry-cocoa/taskbar.svg" class="catalogue-item" data-theme="strawberry-cocoa" data-raster="false">
+    <span class="asset-canvas"><img src="../editorial/fandom-os/strawberry-cocoa/taskbar.svg" alt="Taskbar background" loading="lazy"></span>
+    <strong>Taskbar background</strong><small>1280 × 48 · SVG</small><code>editorial/fandom-os/strawberry-cocoa/taskbar.svg</code></a><a href="../editorial/fandom-os/strawberry-cocoa/titlebar.svg" class="catalogue-item" data-theme="strawberry-cocoa" data-raster="false">
+    <span class="asset-canvas"><img src="../editorial/fandom-os/strawberry-cocoa/titlebar.svg" alt="Titlebar background" loading="lazy"></span>
+    <strong>Titlebar background</strong><small>640 × 34 · SVG</small><code>editorial/fandom-os/strawberry-cocoa/titlebar.svg</code></a><a href="../icons/fandom-os/controls/minimize.svg" class="catalogue-item" data-theme="shared" data-raster="false">
+    <span class="asset-canvas"><img src="../icons/fandom-os/controls/minimize.svg" alt="minimize" loading="lazy"></span>
+    <strong>minimize</strong><small>24 × 24 · SVG</small><code>icons/fandom-os/controls/minimize.svg</code></a><a href="../icons/fandom-os/controls/minimize@2x.png" class="catalogue-item" data-theme="shared" data-raster="true">
+    <span class="asset-canvas"><img src="../icons/fandom-os/controls/minimize@2x.png" alt="minimize 2x" loading="lazy"></span>
+    <strong>minimize 2x</strong><small>48 × 48 · PNG</small><code>icons/fandom-os/controls/minimize@2x.png</code></a><a href="../icons/fandom-os/controls/maximize.svg" class="catalogue-item" data-theme="shared" data-raster="false">
+    <span class="asset-canvas"><img src="../icons/fandom-os/controls/maximize.svg" alt="maximize" loading="lazy"></span>
+    <strong>maximize</strong><small>24 × 24 · SVG</small><code>icons/fandom-os/controls/maximize.svg</code></a><a href="../icons/fandom-os/controls/maximize@2x.png" class="catalogue-item" data-theme="shared" data-raster="true">
+    <span class="asset-canvas"><img src="../icons/fandom-os/controls/maximize@2x.png" alt="maximize 2x" loading="lazy"></span>
+    <strong>maximize 2x</strong><small>48 × 48 · PNG</small><code>icons/fandom-os/controls/maximize@2x.png</code></a><a href="../icons/fandom-os/controls/close.svg" class="catalogue-item" data-theme="shared" data-raster="false">
+    <span class="asset-canvas"><img src="../icons/fandom-os/controls/close.svg" alt="close" loading="lazy"></span>
+    <strong>close</strong><small>24 × 24 · SVG</small><code>icons/fandom-os/controls/close.svg</code></a><a href="../icons/fandom-os/controls/close@2x.png" class="catalogue-item" data-theme="shared" data-raster="true">
+    <span class="asset-canvas"><img src="../icons/fandom-os/controls/close@2x.png" alt="close 2x" loading="lazy"></span>
+    <strong>close 2x</strong><small>48 × 48 · PNG</small><code>icons/fandom-os/controls/close@2x.png</code></a><a href="../icons/fandom-os/controls/play.svg" class="catalogue-item" data-theme="shared" data-raster="false">
+    <span class="asset-canvas"><img src="../icons/fandom-os/controls/play.svg" alt="play" loading="lazy"></span>
+    <strong>play</strong><small>24 × 24 · SVG</small><code>icons/fandom-os/controls/play.svg</code></a><a href="../icons/fandom-os/controls/play@2x.png" class="catalogue-item" data-theme="shared" data-raster="true">
+    <span class="asset-canvas"><img src="../icons/fandom-os/controls/play@2x.png" alt="play 2x" loading="lazy"></span>
+    <strong>play 2x</strong><small>48 × 48 · PNG</small><code>icons/fandom-os/controls/play@2x.png</code></a><a href="../icons/fandom-os/controls/pause.svg" class="catalogue-item" data-theme="shared" data-raster="false">
+    <span class="asset-canvas"><img src="../icons/fandom-os/controls/pause.svg" alt="pause" loading="lazy"></span>
+    <strong>pause</strong><small>24 × 24 · SVG</small><code>icons/fandom-os/controls/pause.svg</code></a><a href="../icons/fandom-os/controls/pause@2x.png" class="catalogue-item" data-theme="shared" data-raster="true">
+    <span class="asset-canvas"><img src="../icons/fandom-os/controls/pause@2x.png" alt="pause 2x" loading="lazy"></span>
+    <strong>pause 2x</strong><small>48 × 48 · PNG</small><code>icons/fandom-os/controls/pause@2x.png</code></a><a href="../icons/fandom-os/controls/stop.svg" class="catalogue-item" data-theme="shared" data-raster="false">
+    <span class="asset-canvas"><img src="../icons/fandom-os/controls/stop.svg" alt="stop" loading="lazy"></span>
+    <strong>stop</strong><small>24 × 24 · SVG</small><code>icons/fandom-os/controls/stop.svg</code></a><a href="../icons/fandom-os/controls/stop@2x.png" class="catalogue-item" data-theme="shared" data-raster="true">
+    <span class="asset-canvas"><img src="../icons/fandom-os/controls/stop@2x.png" alt="stop 2x" loading="lazy"></span>
+    <strong>stop 2x</strong><small>48 × 48 · PNG</small><code>icons/fandom-os/controls/stop@2x.png</code></a><a href="../icons/fandom-os/controls/next.svg" class="catalogue-item" data-theme="shared" data-raster="false">
+    <span class="asset-canvas"><img src="../icons/fandom-os/controls/next.svg" alt="next" loading="lazy"></span>
+    <strong>next</strong><small>24 × 24 · SVG</small><code>icons/fandom-os/controls/next.svg</code></a><a href="../icons/fandom-os/controls/next@2x.png" class="catalogue-item" data-theme="shared" data-raster="true">
+    <span class="asset-canvas"><img src="../icons/fandom-os/controls/next@2x.png" alt="next 2x" loading="lazy"></span>
+    <strong>next 2x</strong><small>48 × 48 · PNG</small><code>icons/fandom-os/controls/next@2x.png</code></a><a href="../icons/fandom-os/controls/previous.svg" class="catalogue-item" data-theme="shared" data-raster="false">
+    <span class="asset-canvas"><img src="../icons/fandom-os/controls/previous.svg" alt="previous" loading="lazy"></span>
+    <strong>previous</strong><small>24 × 24 · SVG</small><code>icons/fandom-os/controls/previous.svg</code></a><a href="../icons/fandom-os/controls/previous@2x.png" class="catalogue-item" data-theme="shared" data-raster="true">
+    <span class="asset-canvas"><img src="../icons/fandom-os/controls/previous@2x.png" alt="previous 2x" loading="lazy"></span>
+    <strong>previous 2x</strong><small>48 × 48 · PNG</small><code>icons/fandom-os/controls/previous@2x.png</code></a><a href="../icons/fandom-os/controls/volume.svg" class="catalogue-item" data-theme="shared" data-raster="false">
+    <span class="asset-canvas"><img src="../icons/fandom-os/controls/volume.svg" alt="volume" loading="lazy"></span>
+    <strong>volume</strong><small>24 × 24 · SVG</small><code>icons/fandom-os/controls/volume.svg</code></a><a href="../icons/fandom-os/controls/volume@2x.png" class="catalogue-item" data-theme="shared" data-raster="true">
+    <span class="asset-canvas"><img src="../icons/fandom-os/controls/volume@2x.png" alt="volume 2x" loading="lazy"></span>
+    <strong>volume 2x</strong><small>48 × 48 · PNG</small><code>icons/fandom-os/controls/volume@2x.png</code></a><a href="../icons/fandom-os/controls/check.svg" class="catalogue-item" data-theme="shared" data-raster="false">
+    <span class="asset-canvas"><img src="../icons/fandom-os/controls/check.svg" alt="check" loading="lazy"></span>
+    <strong>check</strong><small>24 × 24 · SVG</small><code>icons/fandom-os/controls/check.svg</code></a><a href="../icons/fandom-os/controls/check@2x.png" class="catalogue-item" data-theme="shared" data-raster="true">
+    <span class="asset-canvas"><img src="../icons/fandom-os/controls/check@2x.png" alt="check 2x" loading="lazy"></span>
+    <strong>check 2x</strong><small>48 × 48 · PNG</small><code>icons/fandom-os/controls/check@2x.png</code></a><a href="../icons/fandom-os/controls/upload.svg" class="catalogue-item" data-theme="shared" data-raster="false">
+    <span class="asset-canvas"><img src="../icons/fandom-os/controls/upload.svg" alt="upload" loading="lazy"></span>
+    <strong>upload</strong><small>24 × 24 · SVG</small><code>icons/fandom-os/controls/upload.svg</code></a><a href="../icons/fandom-os/controls/upload@2x.png" class="catalogue-item" data-theme="shared" data-raster="true">
+    <span class="asset-canvas"><img src="../icons/fandom-os/controls/upload@2x.png" alt="upload 2x" loading="lazy"></span>
+    <strong>upload 2x</strong><small>48 × 48 · PNG</small><code>icons/fandom-os/controls/upload@2x.png</code></a><a href="../icons/fandom-os/controls/replace.svg" class="catalogue-item" data-theme="shared" data-raster="false">
+    <span class="asset-canvas"><img src="../icons/fandom-os/controls/replace.svg" alt="replace" loading="lazy"></span>
+    <strong>replace</strong><small>24 × 24 · SVG</small><code>icons/fandom-os/controls/replace.svg</code></a><a href="../icons/fandom-os/controls/replace@2x.png" class="catalogue-item" data-theme="shared" data-raster="true">
+    <span class="asset-canvas"><img src="../icons/fandom-os/controls/replace@2x.png" alt="replace 2x" loading="lazy"></span>
+    <strong>replace 2x</strong><small>48 × 48 · PNG</small><code>icons/fandom-os/controls/replace@2x.png</code></a><a href="../icons/fandom-os/controls/grid.svg" class="catalogue-item" data-theme="shared" data-raster="false">
+    <span class="asset-canvas"><img src="../icons/fandom-os/controls/grid.svg" alt="grid" loading="lazy"></span>
+    <strong>grid</strong><small>24 × 24 · SVG</small><code>icons/fandom-os/controls/grid.svg</code></a><a href="../icons/fandom-os/controls/grid@2x.png" class="catalogue-item" data-theme="shared" data-raster="true">
+    <span class="asset-canvas"><img src="../icons/fandom-os/controls/grid@2x.png" alt="grid 2x" loading="lazy"></span>
+    <strong>grid 2x</strong><small>48 × 48 · PNG</small><code>icons/fandom-os/controls/grid@2x.png</code></a><a href="../icons/fandom-os/controls/list.svg" class="catalogue-item" data-theme="shared" data-raster="false">
+    <span class="asset-canvas"><img src="../icons/fandom-os/controls/list.svg" alt="list" loading="lazy"></span>
+    <strong>list</strong><small>24 × 24 · SVG</small><code>icons/fandom-os/controls/list.svg</code></a><a href="../icons/fandom-os/controls/list@2x.png" class="catalogue-item" data-theme="shared" data-raster="true">
+    <span class="asset-canvas"><img src="../icons/fandom-os/controls/list@2x.png" alt="list 2x" loading="lazy"></span>
+    <strong>list 2x</strong><small>48 × 48 · PNG</small><code>icons/fandom-os/controls/list@2x.png</code></a><a href="../icons/fandom-os/controls/chevron.svg" class="catalogue-item" data-theme="shared" data-raster="false">
+    <span class="asset-canvas"><img src="../icons/fandom-os/controls/chevron.svg" alt="chevron" loading="lazy"></span>
+    <strong>chevron</strong><small>24 × 24 · SVG</small><code>icons/fandom-os/controls/chevron.svg</code></a><a href="../icons/fandom-os/controls/chevron@2x.png" class="catalogue-item" data-theme="shared" data-raster="true">
+    <span class="asset-canvas"><img src="../icons/fandom-os/controls/chevron@2x.png" alt="chevron 2x" loading="lazy"></span>
+    <strong>chevron 2x</strong><small>48 × 48 · PNG</small><code>icons/fandom-os/controls/chevron@2x.png</code></a><a href="../icons/fandom-os/controls/saved.svg" class="catalogue-item" data-theme="shared" data-raster="false">
+    <span class="asset-canvas"><img src="../icons/fandom-os/controls/saved.svg" alt="saved" loading="lazy"></span>
+    <strong>saved</strong><small>24 × 24 · SVG</small><code>icons/fandom-os/controls/saved.svg</code></a><a href="../icons/fandom-os/controls/saved@2x.png" class="catalogue-item" data-theme="shared" data-raster="true">
+    <span class="asset-canvas"><img src="../icons/fandom-os/controls/saved@2x.png" alt="saved 2x" loading="lazy"></span>
+    <strong>saved 2x</strong><small>48 × 48 · PNG</small><code>icons/fandom-os/controls/saved@2x.png</code></a><a href="../decorations/fandom-os/pixel-star.svg" class="catalogue-item" data-theme="shared" data-raster="false">
+    <span class="asset-canvas"><img src="../decorations/fandom-os/pixel-star.svg" alt="Pixel sparkle" loading="lazy"></span>
+    <strong>Pixel sparkle</strong><small>32 × 32 · SVG</small><code>decorations/fandom-os/pixel-star.svg</code></a><a href="../decorations/fandom-os/pixel-star@2x.png" class="catalogue-item" data-theme="shared" data-raster="true">
+    <span class="asset-canvas"><img src="../decorations/fandom-os/pixel-star@2x.png" alt="Pixel sparkle 2x" loading="lazy"></span>
+    <strong>Pixel sparkle 2x</strong><small>64 × 64 · PNG</small><code>decorations/fandom-os/pixel-star@2x.png</code></a><a href="../decorations/fandom-os/pixel-heart.svg" class="catalogue-item" data-theme="shared" data-raster="false">
+    <span class="asset-canvas"><img src="../decorations/fandom-os/pixel-heart.svg" alt="Pixel heart" loading="lazy"></span>
+    <strong>Pixel heart</strong><small>32 × 32 · SVG</small><code>decorations/fandom-os/pixel-heart.svg</code></a><a href="../decorations/fandom-os/pixel-heart@2x.png" class="catalogue-item" data-theme="shared" data-raster="true">
+    <span class="asset-canvas"><img src="../decorations/fandom-os/pixel-heart@2x.png" alt="Pixel heart 2x" loading="lazy"></span>
+    <strong>Pixel heart 2x</strong><small>64 × 64 · PNG</small><code>decorations/fandom-os/pixel-heart@2x.png</code></a><a href="../decorations/fandom-os/ascii-twinkle.svg" class="catalogue-item" data-theme="shared" data-raster="false">
+    <span class="asset-canvas"><img src="../decorations/fandom-os/ascii-twinkle.svg" alt="ASCII twinkle" loading="lazy"></span>
+    <strong>ASCII twinkle</strong><small>144 × 112 · SVG</small><code>decorations/fandom-os/ascii-twinkle.svg</code></a><a href="../icons/fandom-os/cursors/arrow.svg" class="catalogue-item" data-theme="shared" data-raster="false">
+    <span class="asset-canvas"><img src="../icons/fandom-os/cursors/arrow.svg" alt="Arrow cursor" loading="lazy"></span>
+    <strong>Arrow cursor</strong><small>32 × 32 · SVG</small><code>icons/fandom-os/cursors/arrow.svg</code></a><a href="../icons/fandom-os/cursors/arrow@1x.png" class="catalogue-item" data-theme="shared" data-raster="true">
+    <span class="asset-canvas"><img src="../icons/fandom-os/cursors/arrow@1x.png" alt="Arrow cursor 1x" loading="lazy"></span>
+    <strong>Arrow cursor 1x</strong><small>32 × 32 · PNG</small><code>icons/fandom-os/cursors/arrow@1x.png</code></a><a href="../icons/fandom-os/cursors/hand.svg" class="catalogue-item" data-theme="shared" data-raster="false">
+    <span class="asset-canvas"><img src="../icons/fandom-os/cursors/hand.svg" alt="Hand cursor" loading="lazy"></span>
+    <strong>Hand cursor</strong><small>32 × 32 · SVG</small><code>icons/fandom-os/cursors/hand.svg</code></a><a href="../icons/fandom-os/cursors/hand@1x.png" class="catalogue-item" data-theme="shared" data-raster="true">
+    <span class="asset-canvas"><img src="../icons/fandom-os/cursors/hand@1x.png" alt="Hand cursor 1x" loading="lazy"></span>
+    <strong>Hand cursor 1x</strong><small>32 × 32 · PNG</small><code>icons/fandom-os/cursors/hand@1x.png</code></a><a href="../frames/fandom-os/filmstrip.svg" class="catalogue-item" data-theme="shared" data-raster="false">
+    <span class="asset-canvas"><img src="../frames/fandom-os/filmstrip.svg" alt="Digital filmstrip" loading="lazy"></span>
+    <strong>Digital filmstrip</strong><small>960 × 120 · SVG</small><code>frames/fandom-os/filmstrip.svg</code></a><a href="../frames/fandom-os/poster-preview.svg" class="catalogue-item" data-theme="shared" data-raster="false">
+    <span class="asset-canvas"><img src="../frames/fandom-os/poster-preview.svg" alt="Poster safe-area corners" loading="lazy"></span>
+    <strong>Poster safe-area corners</strong><small>1080 × 1350 · SVG</small><code>frames/fandom-os/poster-preview.svg</code></a><a href="../frames/fandom-os/video-preview.svg" class="catalogue-item" data-theme="shared" data-raster="false">
+    <span class="asset-canvas"><img src="../frames/fandom-os/video-preview.svg" alt="Video safe-area corners" loading="lazy"></span>
+    <strong>Video safe-area corners</strong><small>720 × 1280 · SVG</small><code>frames/fandom-os/video-preview.svg</code></a><a href="../textures/fandom-os/screen-noise.png" class="catalogue-item" data-theme="shared" data-raster="false">
+    <span class="asset-canvas"><img src="../textures/fandom-os/screen-noise.png" alt="screen-noise" loading="lazy"></span>
+    <strong>screen-noise</strong><small>128 × 128 · PNG</small><code>textures/fandom-os/screen-noise.png</code></a><a href="../textures/fandom-os/pixel-grain.png" class="catalogue-item" data-theme="shared" data-raster="false">
+    <span class="asset-canvas"><img src="../textures/fandom-os/pixel-grain.png" alt="pixel-grain" loading="lazy"></span>
+    <strong>pixel-grain</strong><small>128 × 128 · PNG</small><code>textures/fandom-os/pixel-grain.png</code></a><a href="../textures/fandom-os/fine-halftone.png" class="catalogue-item" data-theme="shared" data-raster="false">
+    <span class="asset-canvas"><img src="../textures/fandom-os/fine-halftone.png" alt="fine-halftone" loading="lazy"></span>
+    <strong>fine-halftone</strong><small>128 × 128 · PNG</small><code>textures/fandom-os/fine-halftone.png</code></a><a href="../textures/fandom-os/titlebar-dither.png" class="catalogue-item" data-theme="shared" data-raster="false">
+    <span class="asset-canvas"><img src="../textures/fandom-os/titlebar-dither.png" alt="titlebar-dither" loading="lazy"></span>
+    <strong>titlebar-dither</strong><small>128 × 32 · PNG</small><code>textures/fandom-os/titlebar-dither.png</code></a><a href="../textures/fandom-os/plastic-highlight.png" class="catalogue-item" data-theme="shared" data-raster="false">
+    <span class="asset-canvas"><img src="../textures/fandom-os/plastic-highlight.png" alt="plastic-highlight" loading="lazy"></span>
+    <strong>plastic-highlight</strong><small>256 × 16 · PNG</small><code>textures/fandom-os/plastic-highlight.png</code></a><a href="../hero/fandom-os/demo-stage.webp" class="catalogue-item" data-theme="shared" data-raster="false">
+    <span class="asset-canvas"><img src="../hero/fandom-os/demo-stage.webp" alt="无人舞台演示图" loading="lazy"></span>
+    <strong>无人舞台演示图</strong><small>960 × 720 · WebP</small><code>hero/fandom-os/demo-stage.webp</code></a></div></section>
+<footer class="review-note">字体角色沿用已确认方案。本机未接入 Plex 字面时，目录使用 Arial / Consolas / Georgia 回退。图标与像素字标均为原创 SVG。</footer>
+</main><script>
+const selector = document.getElementById('theme');
+function updatePreview() {
+  const theme = selector.value;
+  document.documentElement.dataset.fosTheme = theme;
+  document.querySelectorAll('img[data-theme-file]').forEach(image => { image.src = '../' + image.dataset.themeFile.replace('{theme}', theme); });
+  let visible = 0;
+  document.querySelectorAll('.catalogue-item').forEach(card => {
+    const visibleTheme = document.getElementById('all-themes').checked || ['shared', theme].includes(card.dataset.theme);
+    const visibleFormat = document.getElementById('rasters').checked || card.dataset.raster !== 'true';
+    card.hidden = !(visibleTheme && visibleFormat);
+    if (!card.hidden) visible++;
+  });
+  document.getElementById('count').textContent = visible + ' 个文件';
+}
+selector.addEventListener('change', updatePreview);
+document.getElementById('all-themes').addEventListener('change', updatePreview);
+document.getElementById('rasters').addEventListener('change', updatePreview);
+updatePreview();
+</script></body></html>

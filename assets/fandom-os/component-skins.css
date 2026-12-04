@@ -1,0 +1,93 @@
+/* FANDOM OS 26. Standalone component skins; import theme-tokens.css first. */
+.fos-desktop {
+  box-sizing: border-box;
+  color: var(--fos-ink);
+  background: var(--fos-bg);
+  font-family: var(--fos-font-ui);
+  font-size: 16px;
+  line-height: 1.5;
+}
+.fos-desktop *, .fos-desktop *::before, .fos-desktop *::after { box-sizing: border-box; }
+.fos-pixel { image-rendering: pixelated; }
+.fos-meta { color: var(--fos-muted); font: 13px/1.5 var(--fos-font-mono); }
+.fos-window {
+  min-width: 0;
+  overflow: hidden;
+  border: 1px solid var(--fos-ink);
+  border-radius: var(--fos-radius);
+  padding: 3px;
+  background: var(--fos-surface);
+  box-shadow: inset 1px 1px #FFFFFF, inset -1px -1px var(--fos-secondary), 2px 3px 0 #38405224;
+}
+.fos-titlebar {
+  display: flex;
+  align-items: center;
+  gap: 8px;
+  min-height: 44px;
+  padding: 2px 4px 2px 8px;
+  background: var(--fos-bar);
+  box-shadow: inset 0 1px #FFFFFF;
+  border-bottom: 1px solid var(--fos-ink);
+}
+.fos-titlebar > img { width: 24px; height: 24px; image-rendering: pixelated; }
+.fos-titlebar > strong { flex: 1; min-width: 0; font-size: 16px; }
+.fos-titlebar__controls { display: flex; gap: 4px; }
+.fos-control, .fos-button, .fos-tab {
+  appearance: none;
+  color: var(--fos-ink);
+  background: var(--fos-surface);
+  border: 1px solid var(--fos-ink);
+  border-radius: var(--fos-radius);
+  box-shadow: inset 1px 1px #FFFFFF, inset -1px -1px var(--fos-secondary);
+  min-height: var(--fos-control);
+  font: 600 16px/1.25 var(--fos-font-ui);
+}
+.fos-control { display: inline-grid; place-items: center; width: 44px; padding: 8px; }
+.fos-control img { width: 24px; height: 24px; image-rendering: pixelated; }
+.fos-button { padding: 8px 20px; }
+.fos-button--primary { color: #FFFFFF; background: var(--fos-accent); }
+.fos-button:hover, .fos-control:hover, .fos-tab:hover { outline: 1px solid var(--fos-accent); outline-offset: -3px; }
+.fos-button:active, .fos-control:active, .fos-tab[aria-selected="true"] {
+  box-shadow: inset 1px 1px var(--fos-ink), inset -1px -1px #FFFFFF;
+}
+.fos-button:focus-visible, .fos-control:focus-visible, .fos-tab:focus-visible,
+.fos-field:focus-visible, .fos-desktop a:focus-visible {
+  outline: 2px solid var(--fos-focus);
+  outline-offset: 3px;
+}
+.fos-button:disabled, .fos-control:disabled { color: var(--fos-muted); background: var(--fos-bg); cursor: default; }
+.fos-menu { display: flex; gap: 20px; padding: 8px 12px; border-bottom: 1px solid var(--fos-secondary); }
+.fos-content { padding: 16px; }
+.fos-field {
+  width: 100%;
+  min-height: 44px;
+  padding: 10px 12px;
+  color: var(--fos-ink);
+  background: var(--fos-surface);
+  border: 1px solid var(--fos-ink);
+  border-radius: 0;
+  box-shadow: inset 1px 1px var(--fos-secondary);
+  font: 16px/1.5 var(--fos-font-ui);
+}
+.fos-status { display: flex; align-items: center; gap: 8px; padding: 12px 16px; border-top: 1px solid var(--fos-secondary); }
+.fos-list { margin: 0; padding: 0; list-style: none; }
+.fos-list > li { display: flex; align-items: center; gap: 12px; min-height: 48px; padding: 8px 12px; border-bottom: 1px solid var(--fos-secondary); }
+.fos-list > li > img { width: 24px; height: 24px; image-rendering: pixelated; }
+.fos-list > li[aria-selected="true"] { background: var(--fos-selected); outline: 1px dotted var(--fos-ink); outline-offset: -4px; }
+.fos-taskbar { display: flex; flex-wrap: wrap; align-items: center; gap: 8px; min-height: 52px; padding: 4px 8px; background: var(--fos-surface); border-top: 1px solid var(--fos-ink); box-shadow: inset 0 2px #FFFFFF; }
+.fos-tab { display: inline-flex; align-items: center; justify-content: center; gap: 8px; min-width: 100px; padding: 6px 12px; }
+.fos-tab[aria-selected="true"] { background: var(--fos-selected); }
+.fos-tab img { width: 24px; height: 24px; image-rendering: pixelated; }
+.fos-player-controls { display: flex; gap: 8px; align-items: center; }
+.fos-range { accent-color: var(--fos-accent); width: 100%; min-height: 44px; margin: 0; }
+.fos-photo { display: block; width: 100%; background: var(--fos-ink); object-fit: contain; border: 1px solid var(--fos-secondary); padding: 3px; }
+.fos-titlebar--inactive { background: var(--fos-bg); }
+.fos-cursor { cursor: url('../icons/fandom-os/cursors/arrow@1x.png') 3 2, default; }
+.fos-open { cursor: url('../icons/fandom-os/cursors/hand@1x.png') 12 4, pointer; }
+@media (max-width: 600px) {
+  .fos-titlebar { min-height: 52px; }
+  .fos-content { padding: 12px; }
+  .fos-titlebar__controls .fos-control[data-desktop-control] { display: none; }
+  .fos-button { min-height: 48px; }
+  .fos-taskbar { padding-bottom: calc(4px + env(safe-area-inset-bottom)); }
+}
