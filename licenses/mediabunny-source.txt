@@ -1,0 +1,6 @@
+Mediabunny 1.66.5
+Copyright Vanilagy and contributors.
+License: Mozilla Public License 2.0 (mediabunny-MPL-2.0.txt)
+Unmodified upstream source: https://registry.npmjs.org/mediabunny/-/mediabunny-1.66.5.tgz
+Package source: https://www.npmjs.com/package/mediabunny/v/1.66.5
+The project uses the browser WebCodecs encoders. No upstream source files were modified.
